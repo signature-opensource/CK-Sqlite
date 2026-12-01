@@ -94,11 +94,6 @@ public class SqliteSetupAspect : IStObjEngineAspect, ISqliteSetupAspect, IDispos
         return true;
     }
 
-    bool IStObjEngineAspect.OnSkippedRun( IActivityMonitor monitor )
-    {
-        return true;
-    }
-
     bool IStObjEngineAspect.RunPreCode( IActivityMonitor monitor, IStObjEngineRunContext context )
     {
         return true;
